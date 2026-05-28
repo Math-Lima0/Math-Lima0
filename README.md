@@ -9,7 +9,7 @@
   <br>
 
   <!-- Cartões de Estatísticas do GitHub (Contador de Commits e Linguagens) -->
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Math-Lima0&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" alt="Estatísticas" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Math-Lima0&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&v=1" alt="Estatísticas" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Math-Lima0&layout=compact&theme=dracula" alt="Linguagens" />
   
   <br><br>
