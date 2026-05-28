@@ -1,6 +1,5 @@
 <div align="center">
 
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:8B0000,100:111111&height=220&section=header&text=Matheus%20Lima&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Automation%20%7C%20Embedded%20Systems%20%7C%20AI&descAlignY=58"/>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF3131&center=true&vCenter=true&width=750&lines=Automation+%26+Control+Engineer;Embedded+Systems+Developer;AI+%26+Intelligent+Systems;Cloud+%2B+Edge+Integration;Industrial+Automation+%26+IoT)](https://git.io/typing-svg)
@@ -19,7 +18,9 @@ Projeto sistemas inteligentes integrando hardware, automação, software e intel
 
 Meu foco está na construção de soluções confiáveis para o mundo real — desde sistemas embarcados e eletrônica até integrações cloud, automação industrial e arquiteturas orientadas por IA.
 
-💡 Especializado em integração entre sistemas físicos e digitais (*edge + cloud*).
+💡 Especializado na integração entre sistemas físicos e digitais (*edge + cloud*).
+
+> ⚠️ **Nota de R&D:** Os projetos e repositórios aqui apresentados representam estudos, pesquisas independentes, iniciativas acadêmicas e arquiteturas conceituais voltadas para automação, sistemas embarcados e inteligência artificial.
 
 ---
 
@@ -31,29 +32,29 @@ Automação do sistema de tração do dispositivo para substituir pesos mecânic
 ### ⚡ Fórmula SAE — Hidrogênio
 Programação e lógica de controle para sistemas baseados em célula a combustível.
 
-### 🦷 IA para Análise Radiológica
-Motor baseado em LLMs/VLMs para geração assistida de laudos odontológicos.
+### 👁️ Projeto H.O.R.U.S. (Heuristic Optical Recognition Utility System)
+Motor heurístico baseado em VLMs para análise e processamento de dados de imagens radiológicas.
+
+### ⚔️ Projeto A.R.E.S. (Autonomous Revenue & Engagement Swarm)
+Arquitetura R&D de agentes autônomos orquestrados para gestão de pipelines comerciais e extração de dados.
 
 ### 🗣️ Desenvolvimento Contínuo
 Aprimoramento técnico do idioma Inglês com foco profissional.
-
-📄 **Publicação:**  
-[IA como Pilar da Indústria 4.0](https://drive.google.com/file/d/1uLj8iwbO3YXY4N7ZWP8o-ZWhFHY08O7n/view)
 
 ---
 
 # 💻 Projetos em destaque
 
 ## 📚 Minha Mangaleção
-PWA serverless para gerenciamento de coleções físicas e digitais de mangás.
+PWA serverless para gestão de coleções físicas e digitais de mangás.
 
 ### Stack
 `Firebase` `Vanilla JS` `Jikan API` `ES6 Modules`
 
 ### Recursos
-- Auto-preenchimento inteligente
+- Preenchimento automático inteligente
 - Dashboard financeiro
-- Modo loja integrado ao WhatsApp
+- Modo loja integrado com o WhatsApp
 - Estatísticas avançadas
 - Arquitetura Mobile-First
 - Integração com IA
@@ -62,42 +63,40 @@ PWA serverless para gerenciamento de coleções físicas e digitais de mangás.
 
 ---
 
-## 🤖 Assistente Multi-agente para CRM
+## 🚗 Projeto H.E.R.M.E.S. (High-speed Embedded Routing & Micro-controller Execution System)
 
-Arquitetura de automação inteligente integrada ao WhatsApp e CRMs.
-
-### Tecnologias
-`Meta API` `n8n` `Make` `Pipedrive` `Omie`
-
-### Recursos
-- Automação de atendimento
-- Orquestração multi-agente
-- Extração inteligente de dados
-- Fluxos automatizados
-
----
-
-## 🚗 Controle via ESP-NOW
-
-Sistema embarcado de comunicação de baixa latência para controle veicular.
+Sistema embarcado de comunicação de baixa latência para telemetria e controle veicular instantâneo.
 
 ### Tecnologias
-`ESP32` `ESP8266` `ESP-NOW`
+`C/C++` `ESP32` `ESP8266` `Protocolo ESP-NOW`
 
 ### Foco
-- Comunicação robusta
-- Tempo real
-- Baixa latência
-- Sistemas embarcados
+- Comunicação robusta em malha fechada
+- Tempo real e Baixa latência
+- Sistemas embarcados críticos
 
 ---
 
 ## 📳 Metrônomo Digital Inclusivo
 
-Projeto de acessibilidade para pessoas com deficiência auditiva.
+Projeto de hardware focado em acessibilidade para pessoas com deficiência auditiva.
 
 ### Objetivo
-Converter estímulos rítmicos em respostas sensoriais acessíveis.
+Converter estímulos rítmicos em respostas sensoriais e visuais de alta precisão.
+
+---
+
+# 🔬 Pesquisa Científica & Publicações
+
+### 📄 [Inteligência Artificial como Pilar da Indústria 4.0](https://drive.google.com/file/d/1uLj8iwbO3YXY4N7ZWP8o-ZWhFHY08O7n/view)
+*Apresentado no 25º Congresso Nacional de Iniciação Científica (CONIC SEMESP) — Faculdade SENAI de Tecnologia Mecatrônica*
+
+Revisão bibliográfica sistemática analisando a aplicação da Inteligência Artificial nos processos de manufatura industrial entre 2019 e 2024.
+
+**Foco do estudo:**
+- Impacto da IA na **automação, manutenção preditiva e otimização de operações** para aumento de produtividade e redução de custos.
+- Mapeamento dos gargalos de infraestrutura, como altos custos iniciais, conectividade e segurança cibernética.
+- **Sinergia Homem-Máquina:** A defesa de que a automação perfeita não elimina o humano, mas redefine o seu papel, combinando a precisão do software com a criatividade e a ética humana.
 
 ---
 
@@ -143,6 +142,8 @@ Converter estímulos rítmicos em respostas sensoriais acessíveis.
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=Math-Lima0&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
