@@ -14,13 +14,14 @@
 
 # 👨‍💻 Sobre mim
 
-Projeto sistemas inteligentes integrando hardware, automação, software e inteligência artificial.
+Engenheiro focado no desenvolvimento de sistemas inteligentes integrando hardware, automação, software e inteligência artificial.
 
-Meu foco está na construção de soluções confiáveis para o mundo real — desde sistemas embarcados e eletrônica até integrações cloud, automação industrial e arquiteturas orientadas por IA.
+Atuo na construção de soluções para o mundo real — desde sistemas embarcados e eletrônica até arquiteturas cloud, automação industrial e processamento orientado por IA.
 
-💡 Especializado na integração entre sistemas físicos e digitais (*edge + cloud*).
+💡 Especializado na convergência entre sistemas físicos e digitais (*edge + cloud*).
 
 > ⚠️ **Nota de R&D:** Os projetos e repositórios aqui apresentados representam estudos, pesquisas independentes, iniciativas acadêmicas e arquiteturas conceituais voltadas para automação, sistemas embarcados e inteligência artificial.
+
 
 ---
 
@@ -151,6 +152,10 @@ Revisão bibliográfica sistemática analisando a aplicação da Inteligência A
 
 <div align="center">
 
+Sempre aberto a conexões técnicas, discussões sobre arquitetura de sistemas ou colaborações em projetos de IA aplicada.
+
+<br>
+
 <a href="https://www.linkedin.com/in/matheuslim/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
@@ -160,8 +165,6 @@ Revisão bibliográfica sistemática analisando a aplicação da Inteligência A
 </a>
 
 </div>
-
----
 
 <div align="center">
 
