@@ -1,78 +1,169 @@
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Math-Lima0&color=blue" alt="Profile Views" />
 
-  <h1>Matheus Lima</h1>
-  <h3>Automation & Control Engineer · Mechatronics · Intelligent Systems</h3>
 
-  <p>Projeto sistemas que saem do papel e funcionam no mundo real — integrando eletrônica, controle e IA para resolver problemas de ponta a ponta. Do sinal elétrico ao fluxo automatizado, meu foco é simples: fazer sistemas complexos operarem de forma confiável, escalável e inteligente.</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:8B0000,100:111111&height=220&section=header&text=Matheus%20Lima&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Automation%20%7C%20Embedded%20Systems%20%7C%20AI&descAlignY=58"/>
 
-  <br>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF3131&center=true&vCenter=true&width=750&lines=Automation+%26+Control+Engineer;Embedded+Systems+Developer;AI+%26+Intelligent+Systems;Cloud+%2B+Edge+Integration;Industrial+Automation+%26+IoT)](https://git.io/typing-svg)
 
-  <!-- Cartões de Estatísticas do GitHub (Contador de Commits e Linguagens) -->
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Math-Lima0&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&v=1" alt="Estatísticas" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Math-Lima0&layout=compact&theme=dracula" alt="Linguagens" />
-  
-  <br><br>
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=Math-Lima0&style=for-the-badge&color=red" />
+
 </div>
 
 ---
 
-## 🚀 Em andamento
+# 👨‍💻 Sobre mim
 
-*   🧠 **Halo Craniano (R&D):** Automação do sistema de tração do dispositivo para eliminar a necessidade de pesos mecânicos convencionais.
-*   ⚡ **Fórmula SAE — Hidrogênio:** Programação e lógica de controle para o sistema da célula a combustível.
-*   🦷 **IA para Análise Radiológica:** Motor de inteligência artificial (LLMs/VLMs) para geração de rascunhos de laudos odontológicos via análise de radiografias.
-*   🗣️ **Desenvolvimento Contínuo:** Aprimoramento no idioma Inglês focado em nível intermediário/avançado.
+Projeto sistemas inteligentes integrando hardware, automação, software e inteligência artificial.
 
-📄 **Publicação:** [IA como Pilar da Indústria 4.0](https://drive.google.com/file/d/1uLj8iwbO3YXY4N7ZWP8o-ZWhFHY08O7n/view)
+Meu foco está na construção de soluções confiáveis para o mundo real — desde sistemas embarcados e eletrônica até integrações cloud, automação industrial e arquiteturas orientadas por IA.
 
----
-
-## 💻 Projetos em destaque
-
-**📳 Metrônomo Digital Inclusivo**  
-Projeto de acessibilidade: metrônomo digital desenvolvido especificamente para pessoas com deficiência auditiva.  
-→ Adaptação sensorial e foco em usabilidade inclusiva.
-
-**📚 [Minha Mangaleção](https://minha-mangalecao.web.app/)**  
-PWA para gestão de coleções físicas e digitais de mangá.  
-→ Firebase + Jikan API + ES6 Modules + HTML + Modo loja via WhatsApp.
-
-**🤖 Assistente Multi-agente para CRM**  
-Arquitetura de IA integrada ao WhatsApp e CRMs.  
-→ Automação de atendimento e negócios (API da Meta, Hablla).  
-→ Extração e organização de dados em sistemas ERP/CRM (Omie, Pipedrive).  
-→ Orquestração e fluxos via n8n e Make.
-
-**🚗 Controle via ESP-NOW**  
-Sistema de comunicação de baixa latência para controle de veículo.  
-→ Família ESP (ESP32/ESP8266) + protocolo ESP-NOW.  
-→ Foco em tempo real e confiabilidade.
+💡 Especializado em integração entre sistemas físicos e digitais (*edge + cloud*).
 
 ---
 
-## 🛠️ Stack & Especialidades
+# 🚀 Em andamento
 
-**Controle & Hardware**  
-`CLPs` `ESP32 / ESP8266` `Arduino` `PIC16F877A` `IoT` `Eletrônica` `Modelagem e Impressão 3D`
+### 🧠 Halo Craniano (R&D)
+Automação do sistema de tração do dispositivo para substituir pesos mecânicos convencionais.
 
-**Software & IA**  
-`C / C++` `Python` `JavaScript` `HTML` `LLMs & VLMs` `APIs REST` `Firebase`
+### ⚡ Fórmula SAE — Hidrogênio
+Programação e lógica de controle para sistemas baseados em célula a combustível.
 
-**Automação & Integrações**  
-`n8n` `Make` `Pipedrive` `Omie` `API da Meta` `Hablla` `Webhooks`
+### 🦷 IA para Análise Radiológica
+Motor baseado em LLMs/VLMs para geração assistida de laudos odontológicos.
 
-💡 **Destaque:** Integração entre sistemas físicos e digitais (edge + cloud).
+### 🗣️ Desenvolvimento Contínuo
+Aprimoramento técnico do idioma Inglês com foco profissional.
+
+📄 **Publicação:**  
+[IA como Pilar da Indústria 4.0](https://drive.google.com/file/d/1uLj8iwbO3YXY4N7ZWP8o-ZWhFHY08O7n/view)
 
 ---
 
-## 📫 Contato
+# 💻 Projetos em destaque
+
+## 📚 Minha Mangaleção
+PWA serverless para gerenciamento de coleções físicas e digitais de mangás.
+
+### Stack
+`Firebase` `Vanilla JS` `Jikan API` `ES6 Modules`
+
+### Recursos
+- Auto-preenchimento inteligente
+- Dashboard financeiro
+- Modo loja integrado ao WhatsApp
+- Estatísticas avançadas
+- Arquitetura Mobile-First
+- Integração com IA
+
+🔗 https://minha-mangalecao.web.app/
+
+---
+
+## 🤖 Assistente Multi-agente para CRM
+
+Arquitetura de automação inteligente integrada ao WhatsApp e CRMs.
+
+### Tecnologias
+`Meta API` `n8n` `Make` `Pipedrive` `Omie`
+
+### Recursos
+- Automação de atendimento
+- Orquestração multi-agente
+- Extração inteligente de dados
+- Fluxos automatizados
+
+---
+
+## 🚗 Controle via ESP-NOW
+
+Sistema embarcado de comunicação de baixa latência para controle veicular.
+
+### Tecnologias
+`ESP32` `ESP8266` `ESP-NOW`
+
+### Foco
+- Comunicação robusta
+- Tempo real
+- Baixa latência
+- Sistemas embarcados
+
+---
+
+## 📳 Metrônomo Digital Inclusivo
+
+Projeto de acessibilidade para pessoas com deficiência auditiva.
+
+### Objetivo
+Converter estímulos rítmicos em respostas sensoriais acessíveis.
+
+---
+
+# ⚙️ Tecnologias & Especialidades
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/matheuslim/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="mailto:matheus.lim2006@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank" />
-  </a>
+
+## 🔩 Hardware & Controle
+
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-000000?style=for-the-badge)
+![CLPs](https://img.shields.io/badge/CLPs-00599C?style=for-the-badge)
+![Eletrônica](https://img.shields.io/badge/Eletrônica-FF0000?style=for-the-badge)
+![3D](https://img.shields.io/badge/Impressão_3D-5C2D91?style=for-the-badge)
+
+---
+
+## 💻 Software & IA
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![AI](https://img.shields.io/badge/LLMs_&_VLMs-8A2BE2?style=for-the-badge)
+
+---
+
+## 🔗 Automação & Integrações
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge)
+![Make](https://img.shields.io/badge/Make-6D5DF6?style=for-the-badge)
+![Meta API](https://img.shields.io/badge/API_Meta-1877F2?style=for-the-badge&logo=facebook&logoColor=white)
+![Webhooks](https://img.shields.io/badge/Webhooks-000000?style=for-the-badge)
+
+</div>
+
+---
+
+# 📈 Atividade
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Math-Lima0&theme=tokyonight&hide_border=true" />
+
+---
+
+# 📫 Contato
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/matheuslim/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:matheus.lim2006@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚡ Transformando ideias em sistemas inteligentes
+
 </div>
